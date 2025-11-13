@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SINTECCOMUN - Red de transformación empresarial con Inteligencia Artificial">
+    <title>SINTECCOMUN - Transformación Empresarial con IA</title>
+    <!-- Link a la hoja de estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#inicio" class="logo-container">
+                <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761694773/principal_lg0wme.png" alt="SINTECCOMUN Logo" class="logo">
+                <span class="company-name">SINTECCOMUN</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <!-- Enlaces de navegación que llevan a cada sección -->
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#modelo" class="nav-link">Modelo</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="#" class="nav-link" id="proyectosLink">Proyectos</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-icon" id="cartToggle" aria-label="Ver carrito">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.15.27-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN 1: PRESENTACIÓN / HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1 class="hero-title">SINTECCOMUN</h1>
+            <p class="hero-subtitle">Liderando la Transformación Empresarial con Inteligencia Artificial</p>
+            <p class="hero-description">
+                Somos la primera red de soporte empresarial en Latinoamérica que integra asistencia logística, creativa y estratégica con Inteligencia Artificial. Convertimos la IA de un lujo tecnológico a un pilar accesible para el crecimiento.
+            </p>
+            <a href="#contacto" class="btn-primary">Descubre cómo transformar tu empresa</a>
+        </div>
+        <!-- Imagen decorativa de fondo -->
+        <div class="hero-image">
+            <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761694773/Dise%C3%B1o_sin_t%C3%ADtulo_1_oalehs.png" alt="SINTECCOMUN">
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: NOSOTROS -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <h2 class="section-title">Sobre Nosotros</h2>
+            <p class="intro-text">
+                En SINTECCOMUN, creemos que la Inteligencia Artificial no es un lujo tecnológico, sino el pilar que impulsa la evolución empresarial. A través de la innovación, la colaboración y la tecnología, ayudamos a las empresas a crecer de manera inteligente y sostenible.
+            </p>
+            
+            <!-- Tarjetas de Misión y Visión -->
+            <div class="mission-vision-grid">
+                <!-- Tarjeta de Misión -->
+                <div class="mission-vision-card">
+                    <div class="card-icon">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609932/001_G_ADMINISTRATIVA_tne094.jpg" alt="Misión">
+                    </div>
+                    <h3 class="card-title">Misión</h3>
+                    <p class="card-text">
+                        Brindar acompañamiento integral y soluciones inteligentes con IA a emprendedores, PYMEs y empresas consolidadas, optimizando procesos, reduciendo costos y potenciando el crecimiento sostenible.
+                    </p>
+                </div>
+                
+                <!-- Tarjeta de Visión -->
+                <div class="mission-vision-card">
+                    <div class="card-icon">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609931/002_G_ADMINISTRATIVA_yuy21h.jpg" alt="Visión">
+                    </div>
+                    <h3 class="card-title">Visión</h3>
+                    <p class="card-text">
+                        Ser la red líder en Latinoamérica en transformación empresarial mediante Inteligencia Artificial, conectando innovación, colaboración y tecnología para un futuro competitivo e inclusivo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: MODELO DE NEGOCIO -->
+    <section class="business-model" id="modelo">
+        <div class="container">
+            <h2 class="section-title">Nuestro Modelo Estratégico</h2>
+            <p class="section-description">
+                Nuestro modelo se basa en la integración tecnológica, la automatización de procesos y el acompañamiento inteligente a emprendedores, PYMEs y empresas.
+            </p>
+            
+            <!-- Grid de tarjetas del modelo de negocio -->
+            <div class="model-grid">
+                <!-- Tarjeta 1: Planes de Suscripción -->
+                <div class="model-card">
+                    <div class="model-icon">💎</div>
+                    <h3>Planes de Suscripción</h3>
+                    <p>Acceso a herramientas IA y mentorías diseñadas para cada etapa de tu negocio.</p>
+                </div>
+                
+                <!-- Tarjeta 2: Proyectos Personalizados -->
+                <div class="model-card">
+                    <div class="model-icon">🛠️</div>
+                    <h3>Proyectos Personalizados</h3>
+                    <p>Consultorías y automatizaciones adaptadas a las necesidades específicas de tu empresa.</p>
+                </div>
+                
+                <!-- Tarjeta 3: Alianzas Estratégicas -->
+                <div class="model-card">
+                    <div class="model-icon">🤝</div>
+                    <h3>Alianzas Estratégicas</h3>
+                    <p>Programas de transformación digital con Cámara de Comercio e instituciones líderes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: SERVICIOS Y PLANES -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Soluciones Inteligentes con IA</h2>
+            <p class="section-subtitle">Planes diseñados para cada etapa de crecimiento empresarial</p>
+            <p class="section-description">
+                SINTECCOMUN ofrece tres niveles de servicio que combinan automatización, consultoría y tecnología avanzada, ajustándose al tamaño y madurez de tu negocio.
+            </p>
+            
+            <!-- Grid de Planes de Suscripción -->
+            <div class="plans-grid">
+                <!-- Plan 1: Launchpad IA -->
+                <div class="plan-card" data-plan-name="Launchpad IA" data-plan-price="196000">
+                    <div class="plan-header">
+                        <h3>Launchpad IA</h3>
+                        <div class="plan-badge">Ideal para empezar</div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">196.000</span>
+                        <span class="period">/mes</span>
+                    </div>
+                    <p class="plan-audience">Para emprendedores o ideas iniciales</p>
+                    <ul class="plan-features">
+                        <li>✓ Asistente virtual IA</li>
+                        <li>✓ Herramientas básicas</li>
+                        <li>✓ Comunidad exclusiva</li>
+                        <li>✓ Plantillas digitales</li>
+                    </ul>
+                    <button class="plan-button" onclick="addToCart('Launchpad IA', 196000)">Agregar ahora</button>
+                </div>
+                
+                <!-- Plan 2: Optimizer IA (destacado) -->
+                <div class="plan-card featured" data-plan-name="Optimizer IA" data-plan-price="600000">
+                    <div class="plan-badge-featured">Más Popular</div>
+                    <div class="plan-header">
+                        <h3>Optimizer IA</h3>
+                        <div class="plan-badge">Para empresas en crecimiento</div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">600.000</span>
+                        <span class="period">/mes</span>
+                    </div>
+                    <p class="plan-audience">Para PYMEs en crecimiento</p>
+                    <ul class="plan-features">
+                        <li>✓ Automatización avanzada</li>
+                        <li>✓ Mentorías personalizadas</li>
+                        <li>✓ Soporte técnico premium</li>
+                        <li>✓ Formación continua</li>
+                    </ul>
+                    <button class="plan-button featured-button" onclick="addToCart('Optimizer IA', 600000)">Agregar ahora</button>
+                </div>
+                
+                <!-- Plan 3: Strategy & Scale -->
+                <div class="plan-card" data-plan-name="Strategy & Scale" data-plan-price="1000000">
+                    <div class="plan-header">
+                        <h3>Strategy & Scale</h3>
+                        <div class="plan-badge">Máximo impacto</div>
+                    </div>
+                    <div class="plan-price">
+                        <span class="currency">$</span>
+                        <span class="amount">1.000.000</span>
+                        <span class="period">/mes</span>
+                    </div>
+                    <p class="plan-audience">Para empresas consolidadas y corporaciones</p>
+                    <ul class="plan-features">
+                        <li>✓ Consultoría personalizada</li>
+                        <li>✓ Desarrollo de soluciones IA a medida</li>
+                        <li>✓ Soporte premium 24/7</li>
+                        <li>✓ Estrategia corporativa</li>
+                    </ul>
+                    <button class="plan-button" onclick="addToCart('Strategy & Scale', 1000000)">Agregar ahora</button>
+                </div>
+            </div>
+            
+            <!-- Texto informativo debajo de los planes -->
+            <p class="plans-note">
+                ✓ Todos los planes incluyen acceso a actualizaciones IA, mentorías grupales y soporte continuo.
+            </p>
+            
+            <!-- Sección de Áreas de Servicio -->
+            <h2 class="section-title service-areas-title">Lo que Hacemos</h2>
+            
+            <div class="services-grid">
+                <!-- Servicio 1: Ventas Inteligentes -->
+                <div class="service-card">
+                    <div class="service-icon-container">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609678/VENTAS_ailjxv.png" alt="Ventas Inteligentes" class="service-icon">
+                    </div>
+                    <h3>Ventas Inteligentes</h3>
+                    <p>Automatizamos el embudo comercial, optimizamos la captación de leads y utilizamos análisis predictivo para impulsar tus ventas con Inteligencia Artificial.</p>
+                </div>
+                
+                <!-- Servicio 2: Gestión Administrativa -->
+                <div class="service-card">
+                    <div class="service-icon-container">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609679/GESTION_ADMINISTRATIVA_qdngaz.png" alt="Gestión Administrativa" class="service-icon">
+                    </div>
+                    <h3>Gestión Administrativa</h3>
+                    <p>Simplificamos tus operaciones mediante RPA (Robotic Process Automation), chatbots internos y flujos de trabajo inteligentes que eliminan tareas repetitivas.</p>
+                </div>
+                
+                <!-- Servicio 3: Gestión Financiera -->
+                <div class="service-card">
+                    <div class="service-icon-container">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609679/GESTION_FINANCIERA_juozvc.png" alt="Gestión Financiera" class="service-icon">
+                    </div>
+                    <h3>Gestión Financiera</h3>
+                    <p>Utilizamos IA para analizar tus costos, proyectar finanzas y detectar oportunidades de ahorro. Mayor control, menor riesgo.</p>
+                </div>
+                
+                <!-- Servicio 4: Redes Sociales Inteligentes -->
+                <div class="service-card">
+                    <div class="service-icon-container">
+                        <img src="https://res.cloudinary.com/dfe24g06l/image/upload/v1761609678/REDES_SOCIALES_btdzaf.png" alt="Redes Sociales Inteligentes" class="service-icon">
+                    </div>
+                    <h3>Redes Sociales Inteligentes</h3>
+                    <p>Integramos IA generativa para crear contenido estratégico, analizar métricas y fortalecer tu presencia digital con eficiencia y creatividad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: CONTACTO -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <h2 class="section-title">Únete a la Revolución SINTECCOMUN</h2>
+            
+            <!-- Formulario de contacto -->
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mpwodddn" method="POST">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <!-- Redes sociales -->
+            <div class="social-links">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter X">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                        <span>X (Twitter)</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <p class="copyright">© 2025 SINTECCOMUN – Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- CREDITOS DE CREADORES -->
+    <div class="creators">
+        <div class="container">
+            <p class="creators-text">
+                <span>Fabian Gonzalez</span>
+                <span class="separator">•</span>
+                <span>Jesus Torrado</span>
+                <span class="separator">•</span>
+                <span>Bryam Marroquin</span>
+                <span class="separator">•</span>
+                <span>John Rodriguez</span>
+            </p>
+        </div>
+    </div>
+
+    <!-- MODAL DE PROYECTOS -->
+    <div class="projects-overlay" id="projectsOverlay"></div>
+    <div class="projects-modal" id="projectsModal">
+        <div class="projects-header">
+            <h2>Proyectos</h2>
+            <button class="projects-close" id="projectsClose">&times;</button>
+        </div>
+        <div class="projects-content">
+            <iframe 
+                id="projectsIframe"
+                src="https://johnrodriguezcalle.github.io/http-127.0.0.1-5500-index.html/" 
+                frameborder="0"
+                allowfullscreen
+                style="width: 100%; height: 100%; border: none;">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- MODAL DEL CARRITO DE COMPRAS -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2>Carrito de Compras</h2>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-content">
+            <div class="cart-items" id="cartItems">
+                <!-- Los items del carrito se agregarán aquí dinámicamente -->
+                <p class="cart-empty">Tu carrito está vacío</p>
+            </div>
+            
+            <div class="cart-discount">
+                <label for="discountCode">Código de Descuento:</label>
+                <div class="discount-input-group">
+                    <input type="text" id="discountCode" placeholder="Ingresa tu código">
+                    <button onclick="applyDiscount()">Aplicar</button>
+                </div>
+                <p class="discount-message" id="discountMessage"></p>
+            </div>
+            
+            <div class="cart-summary">
+                <div class="cart-summary-line">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotal">$0</span>
+                </div>
+                <div class="cart-summary-line discount-line" id="discountLine" style="display:none;">
+                    <span>Descuento:</span>
+                    <span id="cartDiscount">$0</span>
+                </div>
+                <div class="cart-summary-line total-line">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0</span>
+                </div>
+            </div>
+            
+            <button class="checkout-button" onclick="proceedToCheckout()">Proceder al Pago</button>
+        </div>
+    </div>
+
+    <!-- Link al archivo JavaScript -->
+    <script src="script.js"></script>
+    
+    <!-- Chatbase - Widget de chat con IA -->
+    <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="_LeBfRhVFjkT30jezwnol";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+    </script>
+    
+    <!-- Vapi Widget - Widget de voz con IA -->
+    <vapi-widget
+      public-key="171c09a7-f1f2-4ada-a82a-4d263168c779"
+      assistant-id="f182acee-c5df-4877-b968-15b526dc088d"
+      mode="voice"
+      theme="dark"
+      base-bg-color="#000000"
+      accent-color="#14B8A6"
+      cta-button-color="#000000"
+      cta-button-text-color="#ffffff"
+      border-radius="large"
+      size="full"
+      position="bottom-right"
+      title="TALK WITH AI"
+      start-button-text="Start"
+      end-button-text="End Call"
+      chat-first-message="Hey, How can I help you today?"
+      chat-placeholder="Type your message..."
+      voice-show-transcript="true"
+      consent-required="true"
+      consent-title="Terms and conditions"
+      consent-content="By clicking &quot;Agree,&quot; and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service."
+      consent-storage-key="vapi_widget_consent"
+    ></vapi-widget>
+    <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+</body>
+</html>
